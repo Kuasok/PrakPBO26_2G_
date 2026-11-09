@@ -1,0 +1,48 @@
+=== VERIFIKASI CHECKPOINT CHECKPOINT JOBSHEET 11 (dijalankan dengan javac 27) ===
+
+Compiler : javac 27 / OpenJDK 27
+Perintah : javac -d build $(find src -name "*.java")
+           java -cp build id.ac.polinema.Main
+
+=== 1. Jumlah baris output tiap langkah ===
+   7 out/langkah3.txt     (baseline: array + Bank(10))
+   7 out/langkah4.txt     (Map: output wajib sama)
+   9 out/langkah5.txt     (+ printHistory A003)
+   9 out/langkah6.txt     (repository: output wajib sama dengan Langkah 5)
+  18 out/tugas.txt        (+ BusinessAccount, processMonthEnd, printAllAccounts)
+
+=== 2. Checkpoint Langkah 4: output identik dengan Langkah 3 ===
+$ diff out/langkah3.txt out/langkah4.txt
+(kosong - tidak ada perbedaan)
+
+=== 3. Checkpoint Langkah 6: output identik dengan Langkah 5 ===
+$ diff out/langkah5.txt out/langkah6.txt
+(kosong - tidak ada perbedaan)
+
+=== 4. Checkpoint Langkah 7a (OCP): nama kelas konkret di Account.java / Bank.java ===
+$ grep -n "SavingsAccount\|CheckingAccount\|BusinessAccount" \
+      src/main/java/id/ac/polinema/Account.java src/main/java/id/ac/polinema/Bank.java
+TIDAK DITEMUKAN sama sekali (exit status 1)
+
+=== 5. Checkpoint Langkah 7c (ISP): InterestBearing di CheckingAccount.java / BusinessAccount.java ===
+$ grep -n "InterestBearing" src/main/java/id/ac/polinema/CheckingAccount.java \
+                             src/main/java/id/ac/polinema/BusinessAccount.java
+TIDAK DITEMUKAN pada kedua kelas (exit status 1)
+
+$ grep -rn "implements InterestBearing" src/main/java/id/ac/polinema/
+src/main/java/id/ac/polinema/SavingsAccount.java:3:public class SavingsAccount extends Account implements InterestBearing {
+
+=== 6. Checkpoint Langkah 7b (LSP): satu baris acc.monthlyFee(), nilai berbeda per subclass ===
+$ grep "monthly fee" out/langkah6.txt
+A001 monthly fee: 0.0
+A002 monthly fee: 15000.0
+A003 monthly fee: 0.0
+
+=== 7. Tugas mandiri: BusinessAccount terdaftar tanpa mengubah Account.java / Bank.java ===
+$ grep "A004" out/tugas.txt
+A004 monthly fee: 0.0
+A004 - Budi - balance: 2000000.0
+Account type: Business, minimum balance: 1000000.0
+
+$ grep -n "A004 interest" out/tugas.txt
+TIDAK ADA baris "A004 interest applied" (exit status 1)

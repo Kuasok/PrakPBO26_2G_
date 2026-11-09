@@ -1,0 +1,7 @@
+Withdrawal failed: A003: insufficient balance for a withdrawal of 70000.0
+Withdrawal succeeded, new balance: 70000.0
+A001 interest applied, new balance: 505000.0
+A001 monthly fee: 0.0
+A002 monthly fee: 15000.0
+A003 interest applied, new balance: 71400.0
+A003 monthly fee: 0.0

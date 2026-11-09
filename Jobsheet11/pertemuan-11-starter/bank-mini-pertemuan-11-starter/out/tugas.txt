@@ -1,0 +1,18 @@
+Withdrawal failed: A003: insufficient balance for a withdrawal of 70000.0
+Withdrawal succeeded, new balance: 70000.0
+A001 interest applied, new balance: 505000.0
+A001 monthly fee: 0.0
+A002 monthly fee: 15000.0
+A003 interest applied, new balance: 71400.0
+A003 monthly fee: 0.0
+A004 monthly fee: 0.0
+A001 - Nadia - balance: 505000.0
+Account type: Savings, interest rate: 0.01
+A002 - Sari - balance: 200000.0
+Account type: Checking, overdraft limit: 50000.0
+A003 - Rian - balance: 71400.0
+Account type: Savings, interest rate: 0.02
+A004 - Budi - balance: 2000000.0
+Account type: Business, minimum balance: 1000000.0
+A003 WITHDRAW 30000.0
+A003 DEPOSIT 1400.0
