@@ -1,0 +1,11 @@
+Paket soal quiz praktik PBO (polimorfisme, abstract class dan interface, SOLID).
+Semua soal memakai array, tanpa ArrayList atau List.
+Kasus-A dan Kasus-B setara; bagikan satu kasus untuk tiap mahasiswa.
+
+Sesi1/  : MainSesi1.java (program uji) dan kerangka class loket (ShippingCounter atau RentalCounter)
+          dengan dua method bertanda LENGKAPI. Mahasiswa membuat sendiri hierarki class dan interface.
+Sesi2/  : kode awal. BAGIKAN SETELAH SESI 1 SELESAI, karena berisi hierarki class yang sama dengan kunci Sesi 1.
+          MainAkhir.java.txt diganti namanya menjadi MainAkhir.java oleh mahasiswa setelah ketiga permintaan selesai.
+
+Kode dibuat sederhana untuk keperluan ajar (tanpa validasi input dan exception), jadi bukan kode production.
+Sudah diuji dengan JDK 21.

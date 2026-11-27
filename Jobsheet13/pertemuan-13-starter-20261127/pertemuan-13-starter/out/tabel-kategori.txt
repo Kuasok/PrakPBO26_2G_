@@ -1,0 +1,4 @@
+idkategori	nama	keterangan
+1	Novel	Koleksi buku novel
+2	Referensi	Buku referensi ilmiah
+3	Komik	Komik anak-anak

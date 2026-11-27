@@ -1,0 +1,4 @@
+idbuku	idkategori	judul	penerbit	penulis
+1	1	Timun Mas	Elex Media	Bang Supit
+2	2	Aljabar Linier	Springer	Alex Baldwin
+3	1	Bintang Terang	Erlangga	Mat Sewoot

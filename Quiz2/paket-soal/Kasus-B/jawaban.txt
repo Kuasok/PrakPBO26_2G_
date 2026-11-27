@@ -1,0 +1,29 @@
+Muhammad Ferdi Afiyanto
+2G-TI / 17
+254107020122
+
+JAWABAN SESI 1 - KASUS B (RENTAL KENDARAAN)
+
+1. Vehicle dibuat abstract class karena semua kendaraan punya data yang sama (plat
+   dan lama sewa) serta getInfo() yang sama, tetapi cara menghitung biayanya berbeda
+   sehingga calculateCost() harus diisi sendiri oleh tiap class kendaraan. Kalau
+   dibuat class biasa, calculateCost() harus diberi isi yang tidak masuk akal atau
+   dihitung pakai if/switch jenis kendaraan. Kalau dibuat interface, data plat dan
+   lama sewa serta getInfo() harus ditulis ulang di setiap class karena interface
+   tidak bisa menyimpan data.
+
+2. Dipisah karena tidak semua kendaraan punya kedua kemampuan itu: Motor tidak punya
+   keduanya, Bus hanya GPS, dan Car punya GPS serta asuransi. Kalau ditaruh di class
+   induk, semua kendaraan jadi wajib membuat method yang tidak dipakai. Kalau
+   digabung jadi satu interface, Bus harus membuat method asuransi palsu padahal Bus
+   tidak diasuransikan.
+
+JAWABAN SESI 2 - KASUS B (RENTAL KENDARAAN)
+
+1. FreeVehicle melanggar Liskov Substitution Principle (LSP), salah satu prinsip
+   SOLID, karena ia tidak bisa dipakai sebagai pengganti Vehicle: calculateCost()
+   malah melempar UnsupportedOperationException. Akibatnya getTotalCost() ikut error
+   saat sampai di objek itu, sehingga checkout() dan cetak struk gagal walaupun
+   kendaraan lain benar. Perbaikannya, calculateCost() tetap mengembalikan angka,
+   misalnya 0 untuk kendaraan promo, atau FreeVehicle tidak dibuat sebagai turunan
+   Vehicle kalau biayanya memang tidak bisa dihitung.
